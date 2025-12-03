@@ -1,0 +1,8 @@
+C:\Users\USER\Desktop\KuantumAmbar_CSharp\KuantumAmbar_CSharp\bin\Debug\KuantumAmbar_CSharp.exe.config
+C:\Users\USER\Desktop\KuantumAmbar_CSharp\KuantumAmbar_CSharp\bin\Debug\KuantumAmbar_CSharp.exe
+C:\Users\USER\Desktop\KuantumAmbar_CSharp\KuantumAmbar_CSharp\bin\Debug\KuantumAmbar_CSharp.pdb
+C:\Users\USER\Desktop\KuantumAmbar_CSharp\KuantumAmbar_CSharp\obj\Debug\KuantumAmbar_CSharp.csproj.AssemblyReference.cache
+C:\Users\USER\Desktop\KuantumAmbar_CSharp\KuantumAmbar_CSharp\obj\Debug\KuantumAmbar_CSharp.csproj.CoreCompileInputs.cache
+C:\Users\USER\Desktop\KuantumAmbar_CSharp\KuantumAmbar_CSharp\obj\Debug\KuantumAmbar_CSharp.exe
+C:\Users\USER\Desktop\KuantumAmbar_CSharp\KuantumAmbar_CSharp\obj\Debug\KuantumAmbar_CSharp.pdb
+C:\Users\USER\Desktop\KuantumAmbar_CSharp\KuantumAmbar_CSharp\obj\Debug\KuantumAmbar_CSharp.exe.config
